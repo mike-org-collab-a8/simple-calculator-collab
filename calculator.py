@@ -15,10 +15,15 @@ while True:
     num2 = float(input("Enter operand #2: "))
 
     if choice == 1:
+        # Addition: adds the two operands together
         print("Result:", num1 + num2)
     elif choice == 2:
+        # Subtraction: subtracts the second operand from the first operand
+        # Fixed: was previously using addition (num1 + num2), now correctly performs subtraction
         print("Result:", num1 - num2)
     elif choice == 3:
+        # Multiplication: multiplies the two operands together
         print("Result:", num1 * num2)
     elif choice == 4:
+        # Division: divides the first operand by the second operand
         print("Result:", num1 / num2)
